@@ -1486,3 +1486,51 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* ============================================
+    AJUSTES PARA LA VISUALIZACIÓN DEL MAPA (ANIMADO)
+   ============================================ */
+
+/* 1. Estilos base para el contenedor del mapa */
+.mapa-toggle {
+    
+    transition: max-height var(--transition-normal), opacity var(--transition-normal), margin-top var(--transition-normal);
+    overflow: hidden;
+    max-height: 0; 
+    opacity: 0;
+    margin-top: 0;
+}
+
+/* 2. Estilo para mostrar el mapa (Al hacer clic) */
+.mapa-toggle.mapa-visible {
+    max-height: 500px; 
+    opacity: 1;
+    margin-top: 10px; 
+}
+
+.mapa-toggle iframe {
+    display: block;
+}
+
+
+
+
+/* ============================================
+   ANIMACIÓN FADE IN UP (Global, fuera de @media queries)
+   ============================================ */
+
+/* 1. CLASE BASE: Oculta los elementos inicialmente y configura la transición */
+.fade-in-target {
+    /* Estado inicial: invisible y ligeramente movido hacia abajo */
+    opacity: 0;
+    transform: translateY(40px); 
+    
+    /* Aplica la transición suave */
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out; 
+}
+
+/* 2. CLASE DE ACTIVACIÓN: Estado visible y posición original */
+.fade-in-target.show-animation {
+    opacity: 1;
+    transform: translateY(0);
+}

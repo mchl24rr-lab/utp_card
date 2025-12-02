@@ -13,7 +13,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="#inicio" class="nav-logo">
-                <span class="logo-text">CM</span>
+                <span class="logo-text">MR</span>
             </a>
             <button class="nav-toggle" id="navToggle">
                 <i class="bi bi-list"></i>
@@ -39,16 +39,16 @@
             <div class="hero-text">
                 <p class="hero-greeting">Hola, soy</p>
                 <h1 class="hero-name">Michel Angelo Daniel Rojas Rodríguez</h1>
-                <p class="hero-title">
+                <p class="hero-title fade-in-target">
                     <i class="bi bi-mortarboard-fill"></i>
                     Estudiante de Ingeniería de Sistemas
                 </p>
-                <p class="hero-university">Universidad Tecnológica del Perú - Sede Chimbote</p>
-                <p class="hero-description">
+                <p class="hero-university fade-in-target">Universidad Tecnológica del Perú - Sede Chimbote</p>
+                <p class="hero-description fade-in-target">
                     Apasionado por el desarrollo de software, el análisis de datos, modelado 3D y la creación de soluciones tecnológicas innovadoras. 
                     Comprometido con el aprendizaje continuo y con la mejora, mantenimiento y desarrollo de aplicaciones especializadas que impulsen la eficiencia y la creatividad.
                 </p>
-                <div class="hero-buttons">
+                <div class="hero-buttons fade-in-target">
                     <a href="#contacto" class="btn btn-primary">
                         <i class="bi bi-envelope"></i>
                         Contáctame
@@ -58,11 +58,11 @@
                         Ver Proyectos
                     </a>
                 </div>
-                <div class="hero-social">
+                <div class="hero-social fade-in-target">
                     <a href="https://github.com/mchl24rr-lab" target="_blank" class="social-link" title="GitHub">
                         <i class="bi bi-github"></i>
                     </a>
-                    <a href="www.linkedin.com/in/michel-rojas-rodríguez-502262325" target="_blank" class="social-link" title="LinkedIn">
+                    <a href="https://linkedin.com/in/michel-rojas-rodríguez-502262325" target="_blank" class="social-link" title="LinkedIn">
                         <i class="bi bi-linkedin"></i>
                     </a>
                     <a href="mailto:u21303047@utp.edu.pe" class="social-link" title="Email">
@@ -87,7 +87,7 @@
                 <div class="about-card">
                     <div class="about-text">
                         <p>
-                            Soy <strong>Michel Angelo Daniel Rojas Rodríguez</strong>, estudiante de 7mo ciclo de Ingeniería de Sistemas
+                            Soy <strong>Michel Angelo Daniel Rojas Rodríguez</strong>, estudiante de 8mo ciclo de Ingeniería de Sistemas
                             en la <strong>Universidad Tecnológica del Perú (UTP)</strong> - Sede Chimbote. Nacido y criado
                             en la hermosa ciudad de Chimbote, Áncash.
                         </p>
@@ -100,13 +100,16 @@
                             Me considero una persona proactiva, responsable y con gran capacidad de adaptación.
                             Siempre busco nuevos retos que me permitan crecer profesionalmente y aportar valor a la sociedad.
                         </p>
-                    </div>
+                </div>
                     <div class="about-info">
-                        <div class="info-item">
+                        <div class="info-item" id="botonMostrarMapaAbout">
                             <i class="bi bi-geo-alt-fill"></i>
                             <div>
                                 <span class="info-label">Ubicación</span>
-                                <span class="info-value">Chimbote, Áncash, Perú</span>
+                                <span class="info-value" id="textoUbicacionAbout">Chimbote, Áncash, Perú (Ver mapa)</span>
+                                <div id="mapaContenedorAbout" class="mapa-toggle">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d673292.6681978754!2d-78.57599732546288!3d-9.006912960049034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ac713eff9679e3%3A0xc1f6d27771855950!2sChimbote!5e0!3m2!1ses-419!2spe!4v1764637499954!5m2!1ses-419!2spe" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
                             </div>
                         </div>
                         <div class="info-item">
@@ -220,8 +223,8 @@
                     </div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Educación Secundaria Completa</h3>
-                            <span class="timeline-date">2015 - 2020</span>
+                            <h3>Educación Primaria/Secundaria Completa</h3>
+                            <span class="timeline-date">2013 - 2020</span>
                         </div>
                         <div class="timeline-institution">
                             <img src="../assets/escudoMercedario.jpg" alt="Cervelló" class="institution-logo">
@@ -253,8 +256,8 @@
                     </div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Educación Primaria Completa</h3>
-                            <span class="timeline-date">2010 - 2015</span>
+                            <h3>Educación Primaria</h3>
+                            <span class="timeline-date">2010 - 2012</span>
                         </div>
                         <div class="timeline-institution">
                             <img src="../assets/SanVicentelogo.jpeg" alt="Cervelló" class="institution-logo">
@@ -277,125 +280,6 @@
         </div>
     </section>
 
-    <!-- Experiencia Laboral -->
-    <section id="experiencia" class="section">
-        <div class="container">
-            <h2 class="section-title">
-                <i class="bi bi-briefcase-fill"></i>
-                Experiencia Laboral
-            </h2>
-            <div class="experience-grid">
-                <!-- Trabajo Actual -->
-                <div class="experience-card featured">
-                    <div class="experience-badge">Actual</div>
-                    <div class="experience-header">
-                        <div class="company-logo">
-                            <i class="bi bi-building"></i>
-                        </div>
-                        <div class="experience-info">
-                            <h3>Analista de Sistemas Jr.</h3>
-                            <p class="company-name">SIMA S.A. - Chimbote</p>
-                            <span class="experience-period">
-                                <i class="bi bi-calendar3"></i>
-                                Marzo 2024 - Actualidad
-                            </span>
-                        </div>
-                    </div>
-                    <div class="experience-body">
-                        <p>
-                            Servicio Industrial de la Marina S.A., empresa dedicada a la construcción y reparación naval.
-                            Como parte del equipo de TI, me encargo del análisis, desarrollo y mantenimiento de sistemas
-                            de información empresarial.
-                        </p>
-                        <ul class="experience-tasks">
-                            <li>Desarrollo y mantenimiento de módulos del sistema ERP interno</li>
-                            <li>Análisis de requerimientos y documentación técnica</li>
-                            <li>Soporte técnico nivel 2 a usuarios internos</li>
-                            <li>Gestión de base de datos SQL Server</li>
-                            <li>Automatización de reportes con Python</li>
-                        </ul>
-                        <div class="experience-tech">
-                            <span>C#</span>
-                            <span>.NET</span>
-                            <span>SQL Server</span>
-                            <span>Python</span>
-                            <span>Power BI</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Trabajo Anterior -->
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div class="company-logo">
-                            <i class="bi bi-shop"></i>
-                        </div>
-                        <div class="experience-info">
-                            <h3>Asistente de Sistemas</h3>
-                            <p class="company-name">Machu Picchu Foods S.A.C. - Chimbote</p>
-                            <span class="experience-period">
-                                <i class="bi bi-calendar3"></i>
-                                Junio 2023 - Febrero 2024
-                            </span>
-                        </div>
-                    </div>
-                    <div class="experience-body">
-                        <p>
-                            Empresa del sector agroindustrial dedicada al procesamiento y exportación de productos.
-                            Colaboré en el área de sistemas brindando soporte técnico y desarrollo de soluciones.
-                        </p>
-                        <ul class="experience-tasks">
-                            <li>Configuración y mantenimiento de sistemas SCADA</li>
-                            <li>Soporte técnico a usuarios de planta y oficinas</li>
-                            <li>Mantenimiento preventivo de equipos de cómputo</li>
-                            <li>Desarrollo de macros en Excel para reportes</li>
-                        </ul>
-                        <div class="experience-tech">
-                            <span>SCADA</span>
-                            <span>Excel VBA</span>
-                            <span>Redes</span>
-                            <span>Windows Server</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Prácticas -->
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div class="company-logo">
-                            <i class="bi bi-pc-display"></i>
-                        </div>
-                        <div class="experience-info">
-                            <h3>Practicante de TI</h3>
-                            <p class="company-name">DOIL International S.A.C. - Nuevo Chimbote</p>
-                            <span class="experience-period">
-                                <i class="bi bi-calendar3"></i>
-                                Enero 2023 - Mayo 2023
-                            </span>
-                        </div>
-                    </div>
-                    <div class="experience-body">
-                        <p>
-                            Empresa de servicios integrales. Primeras prácticas pre-profesionales donde adquirí
-                            experiencia en soporte técnico y gestión de sistemas de información.
-                        </p>
-                        <ul class="experience-tasks">
-                            <li>Soporte técnico de primer nivel</li>
-                            <li>Inventario y control de activos de TI</li>
-                            <li>Asistencia en Sistema Integrado de Gestión (SIG)</li>
-                            <li>Documentación de procesos técnicos</li>
-                        </ul>
-                        <div class="experience-tech">
-                            <span>Help Desk</span>
-                            <span>MS Office</span>
-                            <span>SIG</span>
-                            <span>Inventarios</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- Proyectos -->
     <section id="proyectos" class="section section-alt">
@@ -424,7 +308,7 @@
                             <span>JasperReports</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/carlosmendozar/sistema-ventas" target="_blank" class="project-link">
+                            <a href="https://github.com/mendcarlosozar/sistema-ventas" target="_blank" class="project-link">
                                 <i class="bi bi-github"></i>
                                 Código
                             </a>
@@ -769,35 +653,42 @@
                             <i class="bi bi-envelope-fill"></i>
                             <div>
                                 <span class="contact-label">Email</span>
-                                <a href="mailto:u22108456@utp.edu.pe">u22108456@utp.edu.pe</a>
+                                <a href="mailto:u21303047@utp.edu.pe">u21303047@utp.edu.pe</a>
                             </div>
                         </div>
                         <div class="contact-item">
                             <i class="bi bi-telephone-fill"></i>
+                            <a href="https://wa.me/51977328477?text=Hola!%20Quiero%20Contactarte...%20" target="_blank" rel="noopener noreferrer"> 
                             <div>
-                                <span class="contact-label">Teléfono</span>
-                                <a href="tel:+51943567890">+51 943 567 890</a>
+                                <span class="contact-label">Teléfono - WhatsApp Only</span>
+                                <span>+51 977 328 477</span> 
                             </div>
+                            </a>
                         </div>
-                        <div class="contact-item">
-                            <i class="bi bi-geo-alt-fill"></i>
-                            <div>
-                                <span class="contact-label">Ubicación</span>
-                                <span>Chimbote, Áncash, Perú</span>
+                    <div class="contact-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    <div>
+                        <a href="#" id="mostrarMapaBtn"> 
+                            <span class="contact-label">Ubicación</span><br>
+                            <span id="textoUbicacion">Chimbote, Áncash, Perú <br>(Haga clic para ver mapa)</span>
+                        </a>
+                    <div id="mapaContenedor" class="mapa-toggle mapa-oculto">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d673292.6681978754!2d-78.57599732546288!3d-9.006912960049034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ac713eff9679e3%3A0xc1f6d27771855950!2sChimbote!5e0!3m2!1ses-419!2spe!4v1764637499954!5m2!1ses-419!2spe" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                        </div>
                             </div>
-                        </div>
                         <div class="contact-item">
                             <i class="bi bi-linkedin"></i>
                             <div>
                                 <span class="contact-label">LinkedIn</span>
-                                <a href="https://linkedin.com/in/carlosmendozar" target="_blank">linkedin.com/in/carlosmendozar</a>
+                                <a href="https://linkedin.com/in/michel-rojas-rodríguez-502262325" target="_blank">linkedin.com/in/michel-rojas-rodríguez-502262325</a>
                             </div>
                         </div>
                         <div class="contact-item">
                             <i class="bi bi-github"></i>
                             <div>
                                 <span class="contact-label">GitHub</span>
-                                <a href="https://github.com/carlosmendozar" target="_blank">github.com/carlosmendozar</a>
+                                <a href="https://github.com/mchl24rr-lab" target="_blank">https://github.com/mchl24rr-lab</a>
                             </div>
                         </div>
                     </div>
@@ -835,8 +726,8 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <span class="footer-logo">CM</span>
-                    <p>Carlos Mendoza Ríos</p>
+                    <span class="footer-logo">MR</span>
+                    <p>Michel Angelo Rojas Rodríguez</p>
                     <p class="footer-subtitle">Estudiante de Ingeniería de Sistemas - UTP Chimbote</p>
                 </div>
                 <div class="footer-links">
@@ -846,9 +737,9 @@
                     <a href="#contacto">Contacto</a>
                 </div>
                 <div class="footer-social">
-                    <a href="https://github.com/carlosmendozar" target="_blank"><i class="bi bi-github"></i></a>
-                    <a href="https://linkedin.com/in/carlosmendozar" target="_blank"><i class="bi bi-linkedin"></i></a>
-                    <a href="mailto:u22108456@utp.edu.pe"><i class="bi bi-envelope-fill"></i></a>
+                    <a href="https://github.com/mchl24rr-lab" target="_blank"><i class="bi bi-github"></i></a>
+                    <a href="https://linkedin.com/in/michel-rojas-rodríguez-502262325" target="_blank"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:u21303047@utp.edu.pe"><i class="bi bi-envelope-fill"></i></a>
                 </div>
             </div>
             <div class="footer-bottom">

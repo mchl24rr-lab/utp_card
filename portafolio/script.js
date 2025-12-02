@@ -1,6 +1,6 @@
 /* ============================================
    PORTAFOLIO WEB - SCRIPTS
-   Carlos Mendoza Ríos - Estudiante UTP
+   Rojas Rodríguez Michel Angelo Daniel - Estudiante UTP
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -252,12 +252,86 @@ document.addEventListener('DOMContentLoaded', function() {
             if (index < text.length) {
                 heroGreeting.textContent += text.charAt(index);
                 index++;
-                setTimeout(typeText, 80);
+                setTimeout(typeText, 50);
+            }else {
+            startFadeInAnimation(); 
+        }
+        }
+
+        setTimeout(typeText, 10);
+    }
+
+    // ============================================
+    // EFECTO TYPING EN HERO
+    // ============================================
+    const heroName = document.querySelector('.hero-name');
+    if (heroName) {
+        const text = heroName.textContent;
+        heroName.textContent = '';
+        let index = 0;
+
+        function typeText() {
+            if (index < text.length) {
+                heroName.textContent += text.charAt(index);
+                index++;
+                setTimeout(typeText, 40);
             }
         }
 
-        setTimeout(typeText, 500);
+        setTimeout(typeText,500);
     }
+
+
+    // -------------------------------------------
+// FUNCIÓN PARA LA APARICIÓN SUAVE (FADE IN UP)
+// -------------------------------------------
+const heroTitle = document.querySelector('.hero-title');
+const heroUniversity = document.querySelector('.hero-university');
+const heroDescription = document.querySelector('.hero-description');
+const heroButtons = document.querySelector('.hero-buttons');
+const heroSocial = document.querySelector('.hero-social');
+
+/**
+ * Inicia la animación de aparición (Fade In Up) para el título y la universidad.
+ * Se llama después de que el nombre haya terminado de escribirse.
+ */
+function startFadeInAnimation() {
+    // Pausa corta antes de empezar a aparecer
+    setTimeout(() => {
+        if (heroTitle) {
+            // Aplica la clase que activa la animación CSS
+            heroTitle.classList.add('show-animation'); 
+        }
+
+        if (heroUniversity) {
+            // Retraso de 200ms para un efecto secuencial
+            setTimeout(() => {
+                heroUniversity.classList.add('show-animation');
+            }, 150); 
+        }
+        if (heroDescription) {
+            // Retraso de 400ms para un efecto secuencial
+            setTimeout(() => {
+                heroDescription.classList.add('show-animation');
+            }, 250); 
+        }
+        if (heroButtons) {
+            // Retraso de 600ms para un efecto secuencial
+            setTimeout(() => {
+                heroButtons.classList.add('show-animation');
+            }, 350);
+        }
+
+        if (heroSocial) {
+            // Retraso de 800ms para un efecto secuencial
+            setTimeout(() => {
+                heroSocial.classList.add('show-animation');
+            }, 450); 
+        }
+
+    }, 100); // Pausa de 300ms después del último typing
+}
+
 
     // ============================================
     // PARALLAX EN HERO
@@ -451,9 +525,9 @@ document.addEventListener('DOMContentLoaded', function() {
     // CONSOLE WELCOME MESSAGE
     // ============================================
     console.log('%c¡Hola! 👋', 'font-size: 24px; font-weight: bold; color: #C1272D;');
-    console.log('%cPortafolio de Carlos Mendoza Ríos', 'font-size: 14px; color: #333;');
+    console.log('%cPortafolio de Michel Rojas Rodríguez', 'font-size: 14px; color: #333;');
     console.log('%cEstudiante de Ingeniería de Sistemas - UTP Chimbote', 'font-size: 12px; color: #666;');
-    console.log('%c¿Interesado en el código? Visita mi GitHub: github.com/carlosmendozar', 'font-size: 12px; color: #8B1A1F;');
+    console.log('%c¿Interesado en el código? Visita mi GitHub: github.com/mchl24rr-lab', 'font-size: 12px; color: #8B1A1F;');
 });
 
 // ============================================
@@ -504,3 +578,61 @@ toastStyles.textContent = `
     }
 `;
 document.head.appendChild(toastStyles);
+
+
+
+// ============================================
+// MAPA DESPLEGABLE- CONTACTO 
+// ============================================
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. Obtener los elementos por su ID
+    const botonMostrar = document.getElementById('mostrarMapaBtn');
+    const contenedorMapa = document.getElementById('mapaContenedor');
+    const textoUbicacion = document.getElementById('textoUbicacion');
+
+    if (botonMostrar && contenedorMapa && textoUbicacion) {
+        botonMostrar.addEventListener('click', function(e) {
+            e.preventDefault(); 
+            
+            contenedorMapa.classList.toggle('mapa-oculto');
+            contenedorMapa.classList.toggle('mapa-visible');
+            
+            const esVisible = contenedorMapa.classList.contains('mapa-visible');
+            
+            if (esVisible) {
+                textoUbicacion.textContent = 'Chimbote, Áncash, Perú (Click para cerrar) ';
+                contenedorMapa.style.opacity = '1'; 
+            } else {
+                textoUbicacion.textContent = 'Chimbote, Áncash, Perú (Ver mapa)';
+                contenedorMapa.style.opacity = '0'; 
+            }
+        });
+    }
+});
+
+// ============================================
+// MAPA DESPLEGABLE - SECCIÓN ABOUT
+// ============================================
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. Obtener los elementos por su ID
+    const botonMostrar = document.getElementById('botonMostrarMapaAbout');
+    const contenedorMapa = document.getElementById('mapaContenedorAbout');
+    const textoUbicacion = document.getElementById('textoUbicacionAbout');
+
+    if (botonMostrar && contenedorMapa && textoUbicacion) {
+
+        botonMostrar.addEventListener('click', function(e) {
+            e.preventDefault(); 
+            
+            contenedorMapa.classList.toggle('mapa-visible');
+
+            const esVisible = contenedorMapa.classList.contains('mapa-visible');
+            
+            if (esVisible) {
+                textoUbicacion.textContent = 'Chimbote, Áncash, Perú (Click para cerrar)';
+            } else {
+                textoUbicacion.textContent = 'Chimbote, Áncash, Perú (Ver mapa)';
+            }
+        });
+    }
+});

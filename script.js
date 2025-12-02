@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
         location: 'Chimbote, Perú',
         links: {
             github: 'https://github.com/mchl24rr-lab',
-            linkedin: 'www.linkedin.com/in/michel-rojas-rodríguez-502262325',
+            linkedin: 'https://linkedin.com/in/michel-rojas-rodríguez-502262325',
             portfolio: './portafolio/index.html',
             email: 'mailto:u21303047@utp.edu.pe',
             cv: 'documents/cv.pdf',
